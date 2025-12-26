@@ -1,0 +1,12 @@
+### GET request to example server
+POST http://localhost:8080/api/restaurants
+Content-Type: application/json
+
+{
+    "name": "James",
+    "address": "Herber Macaulay Way",
+    "phoneNumber": "12345678901",
+    "description": "greetings brethren",
+    "category": "RESG"
+}
+###
